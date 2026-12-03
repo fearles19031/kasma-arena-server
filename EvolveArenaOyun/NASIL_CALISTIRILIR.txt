@@ -1,0 +1,41 @@
+EvolveArena - yeni ana menü
+
+KLASÖR YAPISI (hepsi aynı klasörde durmalı)
+  EvolveArena.py        oyunun kendisi (ana menüyü main_menu.py'den yükler)
+  main_menu.py          ana menü: arka plan, gerçek tıklama alanları, canlı değerler, çizim
+  menu_effects.py       kar, ışık parıltıları, buton ışıması, OYNA altın parıltısı
+  dragon_animation.py   ejderha: kanat çırpma, süzülme, kuyruk, mavi alev, enerji ışıması
+  menu_config.py        buton koordinatları, ejderha yeri/boyu, efekt ayarları
+  assets/menu/          EvolveArena_1920x1080.png, EvolveArena_2560x1440.png,
+                        santa_1920.png / santa_2560.png (görselden ayrılan kızak),
+                        dragon/ (ejderha parçaları), fonts/ (Barlow, OFL lisansı)
+  assets/armory/        armory_bg.png (Silahlık ekranının arka planı)
+  DEGISIKLIKLER_v8.txt  bu sürümde değişenler + neyin test edildiği (v6, v7 eskiler)
+  SUNUCU_GUNUN_BIRINCISI.txt  dünya 1.'si ödülü için sunucuya eklenmesi gerekenler
+
+ÇALIŞTIRMA
+  pip install pygame-ce        (normal "pygame" de çalışır)
+  python EvolveArena.py
+
+ÇÖZÜNÜRLÜK
+  Ayarlar > ÇÖZÜNÜRLÜK'ten pencere boyunu ya da tam ekranı seç.
+  1920x1080 pencerede 1920 görseli, 2560x1440 pencerede 2560 görseli piksel piksel çizilir.
+
+FPS
+  Ayarlar > FPS SINIRI ne seçildiyse ona kadar çıkar.
+  Menü önce ekran kartında çizilir. Ekran kartı yavaşsa (ilk ~2 sn ölçülür) kendiliğinden
+  işlemcide, yine ekranın kendi çözünürlüğünde çizilir. (menu_config.py: GPU_AUTO_FALLBACK)
+
+AYARLAR (menu_config.py)
+  LIVE_VALUES = True    görselde sabit yazan değerler (zorluk, elmas, karakter, giriş durumu,
+                        kartopu) gerçek verinden farklıysa yalnız o küçük alan güncellenir.
+                        False: görsel hiç değişmeden gösterilir.
+  DRAGON = {...}        ejderhanın boyu, kanat hızı, alev aralığı
+  DRAGON_ROUTE = {...}  ejderhanın rotası: bekleme noktaları, bekleme süresi (10 sn),
+                        kaybolduktan sonra yeniden gelme süresi (20 sn)
+  SANTA = {...}         Noel Baba'nın uçuş yolu, süresi ve iki geçiş arası
+  SNOW_FLAKES           kar tanesi sayısı
+
+SORUN OLURSA
+  Yeni menü hata verirse oyun çökmez; eski menüyle devam eder ve hatayı kayıt
+  klasöründeki crash_log.txt dosyasına yazar. O dosyayı gönder.

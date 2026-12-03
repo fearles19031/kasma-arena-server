@@ -1,0 +1,124 @@
+EVOLVE ARENA - BU SÜRÜMDE DEĞİŞENLER (v6)
+==========================================
+
+FPS (oyun içi - en öncelikli)
+- Mor / mutant / kudurmuş yaratıklar az sayıdayken de gövdeleri ortak hazır karelerden
+  basılıyor (hâle, alev ve halkaları yine tam ayrıntılı). Eskiden her biri her karede
+  baştan çiziliyordu.
+- Doğma animasyonundaki yaratıklar (güçlü silahla sürekli ölüp doğan kalabalık) hazır
+  karenin küçültülmüş hâlinden basılıyor.
+- Mor yaratığın başındaki alev hazır karelerden (2 sn döngü).
+- Cehennem korları: yalnız kameranın gördüğü kısım, tek toplu çizim.
+- Yerdeki altınlar tek toplu çizim.
+- HUD yüksek FPS'te saniyede en çok 40 kez yeniden çiziliyor.
+- Keskin ölçeklemede iki doku sırayla kullanılıyor (ekran kartında bekleme olmasın).
+- Ölçüm (bu makinede, 1280x720, aynı senaryo, eski -> yeni):
+    Taş Meydan 25. dalga : 168 -> 206 FPS
+    Cehennem 40. dalga   : 105 -> 154 FPS
+    170 yaratık          :  70 ->  96 FPS
+  (Ekran kartı olmayan test makinesi; senin bilgisayarındaki sayılar farklı olur.)
+
+FPS (ekranlar)
+- Silah armaları: madalyon bir kez çizilip saklanıyor, sembol saniyede 12 kez tazeleniyor.
+- Şapka / gözlük önizlemeleri, skin kartları, kıyafet kartları, ustalık madalyonları
+  hazır görüntüden. Menü arka planları saniyede 30 kez çiziliyor.
+- Ölçüm (bu makinede, 1280x720): silahlık 129+, skin market 150, kıyafet 136,
+  ustalık 190 FPS civarı.
+
+Ana menü
+- Zorluk değişince arkada beliren silik "KABUS" yazısı düzeltildi (üzerine gelince
+  çizilen aydınlatma görselin eski yazısını kullanıyordu).
+- Ejderha: çırpıp süzülerek uçar, gittiği yöne göre yatar (tırmanırken burun yukarı),
+  sağdaki uçan kayalığa ve soldaki kaleye kanatlarını katlayarak konar, konmuşken nefes
+  alır ve ağzından alev çıkarır, sonra kanat açıp kalkar.
+- Noel Baba: küçülme ve kayboluş artık basamaksız ve yavaş (birkaç saniyeye yayılmış);
+  giderken "HO HO HO" yazısı ve sesi (ses oyunun kendi ses üreticisiyle yapılıyor).
+- ESC: ana menüde Ayarlar'ı açar, diğer ekranlarda geri (açık onay / çark penceresini
+  önce kapatır).
+
+Dünya 1.'si ödülü (I'M GOD rozeti + GOD pelerini)
+- Eski otomatik ödül herkesten kaldırıldı (yeni sürüm göstermiyor).
+- Yalnız Yapimci1903: L -> "günd" (başlat), "ver pelerin gün <ad>", "al pelerin gün <ad>".
+- Sunucuya eklenmesi gerekenler: SUNUCU_GUNUN_BIRINCISI.txt
+
+Denge
+- 1. dalgada yavrular tek vuruşta, sürüngenler (yuvarlak olanlar) iki vuruşta ölür.
+  Sonraki dalgalarda can sistemi aynen.
+- Cehennem yaratıkları: can, hasar ve hız %10 düşük.
+
+Skinler
+- 14 skin kaldırıldı (Kızıl Şahin ... Yönelmeli Şahin), yerlerine 14 yeni skin:
+  Kar Perisi, Kuzey Işığı Muhafızı, Hediye Cini, Buz Ejderi, Ay Okçusu, Kristal Golem,
+  Yıldız Kâşifi, Rüzgâr Şamanı, Saat Baykuşu, Fener Hayaleti, Güneş Paladini,
+  Gece Kurdu, Gelgit Çağırıcı, Kardan Adam. Her birinin kendi görünüşü, imza pasifi ve
+  yeteneği var.
+- Kaldırılan bir skine sahip olan oyuncu onun yerine geçen yeni skini alır (kuşanılıysa
+  o kuşanılır).
+
+Silahlar
+- Yuvarlanan Kaya kaldırıldı (eski kayıtlarda da temizlenir).
+- Sarmaşık: daha hızlı, daha uzun; dolandığı yaratıkları hattın üstüne çekip neredeyse
+  durdurur. Evrim: I zehirli diken + spor bulutu, II dallar ikiye çatallanır,
+  III Yaşam Ağacı daha güçlü + çiçekler iyileştirir.
+- Altın Bokböcekleri evrimleri: I kutsal kum (büyük patlama, yaratıkları ortaya çeker),
+  II yanan güneş izi + 3 yavru böcek farklı hedeflere, III her atışta dev firavun böceği
+  ve 6 altın patlama halkası.
+
+Şapka / pelerin / gözlük satın alma
+- Tıklayınca hemen alınmaz: "SATIN ALINSIN MI?" penceresi (SATIN AL / VAZGEÇ).
+
+Silahlık
+- Gönderdiğin Silahlık görseli arka plan oldu (kartlar ve yazılar temizlenip oyunun
+  kendi kartları görseldeki stilde çiziliyor: karlı üst kenar, silah rengine boyalı
+  gövde, yeşil YENİDEN AÇ / koyu KAPAT butonu, mor ANA MENÜYE DÖN).
+- Ana menünün efekt kodu: yağan kar (kartların arkasından geçer), ampul/fener
+  parıltıları, kartın üzerine gelince ışıma, armalarda gezinen parıltı. Ejderha yok.
+- Dosya: assets/armory/armory_bg.png
+
+Ayrıca düzeltilenler
+- Yeni bir hesaba geçerken oluşabilecek çökme (kayıt varsayılanında eksik alan).
+- Üst üste binen hasar azaltmaları hasarı iyileştirmeye çeviremez (alt sınır %10).
+
+NE TEST EDİLDİ / EDİLEMEDİ
+- Test edildi (ekransız test ortamında, pygame-ce 2.5.8 ve pygame 2.6.1):
+  ana menü 15/15 tıklama, ESC akışı, kıyafet satın alma onayı, 1. dalga vuruş sayıları,
+  cehennem değerleri, 14 yeni skinin her biri 25 sn oyun + yetenek (hata yok), sarmaşık ve
+  böcek her evrim kademesinde, ejderha/Noel Baba zaman çizelgesi ve ekran görüntüleri,
+  bellek (ana menüde 230 sn: ~340 MB, sabit), hile koruması temiz.
+- Test EDİLEMEDİ: gerçek ekran kartı ve monitör (test makinesinde yok), "HO HO HO"
+  sesinin kulağa nasıl geldiği (ses üretiliyor ama dinlenemedi), sunucu tarafı
+  (günd / ver / al komutları sunucu bu uç noktaları ekleyene kadar hata döner).
+
+
+v6.1 EKLERİ
+===========
+Kitaplık ve Skin Market
+- Gönderdiğin Kitaplık ve Skin Market görselleri arka plan oldu (yazılar, kartlar, sekmeler,
+  butonlar ve "Windows'u Etkinleştir" filigranı temizlendi; bunları oyun kendisi çiziyor).
+- Kitaplık: karlı koyu kartlar, açık kitapta yeşil kenar, mor sekmeler, gül kurusu dönüş butonu.
+- Skin Market (ve aynı sekmeli şapka/gözlük/pelerin/pet ekranı): şeker çubuğu kenarlı karlı
+  kartlar, simgeli mor sekmeler, Noel şapkalı başlık, kar taneli mor dönüş butonu.
+  Kartlarda GÜNCEL skinler (görseldeki eski skinler değil).
+- İkisinde de ana menünün kar ve ışık efektleri; kar kartların arkasından geçer.
+- Dosyalar: assets/armory/library_bg.png, assets/armory/skins_bg.png
+
+Ejderha
+- Gövde resmi parçalara ayrıldı: baş-boyun, ön sol ayak, ön sağ ayak, arka ayaklar. Her parça
+  kendi eklem noktasından döner.
+- Uçarken ayaklarını gövdesinin altına toplar, inişe yaklaşırken uzatır, konunca açar.
+- Baş kanat çırpışıyla öne arkaya sallanır; konmuşken etrafa bakınır, alev püskürtürken başını indirir.
+- Uzun geçişte kısa dalış: kanatlar yarı kapanır, burun aşağı; sonra hızlı çırpışla toparlanır.
+- Kanat uçlarından buz izi, ağızdan soğuk nefes buharı, iniş ve kalkışta kar savrulması.
+
+FPS (1920x1080 ve diğer boylar)
+- Oyun içi görüntü sunumu her pencere boyunda bir kez ölçülür: iki geçişli keskin ölçekleme o
+  bilgisayarda belirgin yavaşsa tek geçişli hızlı yol seçilir (ekran kartında hangisi hızlıysa).
+- HUD saniyede 30 kez, mangal/meşale alevleri hazır karelerden.
+- Ölçüm (bu test makinesinde ekran kartı yok, 1920x1080, eski -> yeni):
+    Taş Meydan 30. dalga : 73 -> 157 FPS
+    Cehennem 40. dalga   : 66 -> 139 FPS
+- Ana menü tıklama testi 1280x720, 1366x768, 1600x900, 1920x1080, 2560x1440, 3840x2160'ta 15/15.
+  Ekran büyükse ana menü büyük görselle (2560), küçükse 1920 görselle kendi çözünürlüğünde çizilir.
+
+NE TEST EDİLEMEDİ: gerçek ekran kartı / monitör (sunum ölçümü senin bilgisayarında kendiliğinden
+yapılır; seçimi oyun konsoluna "sunum: ..." diye yazar).

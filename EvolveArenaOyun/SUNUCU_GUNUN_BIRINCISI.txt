@@ -1,0 +1,47 @@
+GÜNÜN DÜNYA 1.'Sİ ÖDÜLÜ (I'M GOD rozeti + GOD pelerini) - SUNUCU TARAFI
+=====================================================================
+
+Bu pakette yalnız OYUN (istemci) var; sunucu kodu (kasma-arena-server) bu klasörde
+değil. İstemci tarafı hazır; ödülün gerçekten verilip alınması için sunucuya aşağıdaki
+3 uç nokta ve 1 alan eklenmeli. Sunucu bunları eklemeden komutlar sohbet kutusunda
+"olmadı: ..." hatası verir (oyun bozulmaz).
+
+1) Artık OTOMATİK ödül yok
+   - Sunucudaki "her gün dünya 1.'sine otomatik GOD ver" işi kapatılmalı.
+   - İstemci artık yalnız "god_admin": true işareti olan ödülü gösteriyor. Bu yüzden
+     eski otomatik verilen rozet ve pelerin, yeni sürümde HERKESTEN kalktı
+     (sunucu bir şey yapmasa da görünmez). Temiz olsun diye sunucuda da bütün
+     oyuncuların god_until değeri 0 yapılabilir.
+
+2) İlerleme (progress) alanları
+   - god_until : ödülün bittiği an (unix saniye)  [zaten vardı]
+   - god_admin : true  -> yöneticinin verdiği ödül (YENİ). İstemci bunu görmezse
+                 rozet/pelerin göstermez.
+   - Dünya sıralaması satırlarında (pf / profil) da "god": true ile birlikte
+     "god_admin": true gönderilmeli; yoksa rozet çıkmaz.
+   - ÖNEMLİ: oyuncunun kendi gönderdiği ilerlemedeki god_until / god_admin
+     değerlerine sunucu güvenmemeli (yalnız sunucu yazar).
+
+3) Yalnız Yapimci1903 hesabının çağırabileceği uç noktalar
+   (istemci diğer admin komutlarındaki gibi token + device + device_legacy yollar)
+
+   POST /admin/god_daily   {token, device, device_legacy, days: 7}
+        -> o anki günlük dünya 1.'sine ödülü verir (god_until = şimdi + 7 gün,
+           god_admin = true, cosmetics_owned'a "cape_imgod" ekler)
+        <- {success: true, name: "<kazananın adı>"}
+
+   POST /admin/god_give    {token, device, device_legacy, name, days: 7}
+        -> adı verilen oyuncuya aynı ödülü verir
+        <- {success: true, name: "<ad>"}
+
+   POST /admin/god_take    {token, device, device_legacy, name}
+        -> god_until = 0, god_admin = false, "cape_imgod" sahipliğini kaldırır
+        <- {success: true, name: "<ad>"}
+
+   Hata durumunda: {success: false, error: "<açıklama>"}
+
+4) Oyundaki komutlar (L ile açılan sohbet kutusu, yalnız Yapimci1903 ile girişliyken)
+   günd                      -> ödülü başlat (o anki dünya 1.'sine)
+   ver pelerin gün <ad>      -> rozet + pelerin ver
+   al pelerin gün <ad>       -> rozet + pelerini geri al
+   Başka hesaplar yazarsa "yetkin yok" cevabı alır.

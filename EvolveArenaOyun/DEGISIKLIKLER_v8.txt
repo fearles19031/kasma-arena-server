@@ -1,0 +1,108 @@
+EVOLVE ARENA - BU SÜRÜMDE DEĞİŞENLER (v8)
+==========================================
+
+1) HER KARAKTERİN KENDİ İMZA SALDIRISI (38 karakter, 38 ayrı vuruş)
+--------------------------------------------------------------------
+v7'de karakterler 10 sınıfa bağlanmıştı ama aynı sınıftakiler aynı şekilde vuruyordu
+(4 nişancı, 5 silahşor, 7 büyücü...). Artık sınıf yalnız can / zırh / hız / tempo ve dash'i
+belirliyor; sol tıkın NASIL vurduğu ve animasyonu her karakterde ayrı. Her birinin ayrıca
+belli aralıkla gelen bir ÖZEL vuruşu var.
+
+ NİŞANCI sınıfı
+  Klasik Mavi        PLAZMA TARAMASI   3'lü plazma taraması / 5.: delip geçen RAY IŞINI
+  Ay Okçusu          AY OKU            yayı gerip ağır delici ok / 5.: HİLAL YAĞMURU
+  Yıldız Kâşifi      YILDIZ LAZERİ     anında vuran lazer / 5.: hedefe SÜPERNOVA düşer
+  Orman Ruhu         DİKEN YOLU        yerden sırayla fışkıran sarmaşık / 5.: ORMAN KAFESİ
+ SİLAHŞOR sınıfı
+  Hediye Cini        HEDİYE YAĞMURU    zıplayan, konfetiyle patlayan paketler / 8.: SÜRPRİZ PAKET
+  Ağ Ustası          AĞ ATIŞI          yavaşlatıp çeken ağ ipliği / 8.: AĞ TUZAĞI
+  Ölümsüz Kiralık    ÇİFT TABANCA      iki elden sırayla ateş / 8.: dönerek ÖLÜM VALSİ
+  Korsan Kral        ÇAKMAKLI SAÇMA    7 saçma, duman, geri tepme (yavaş) / 4.: GÜLLE
+  Neon Sürücü        NEON DİSK         gidip geri dönen disk / 8.: ÇİFT DİSK
+ MUHAFIZ sınıfı
+  Kuzey Işığı Muh.   IŞIK DALGASI      kalkan darbesi + ilerleyen ışık dalgası / 3.: IŞIK SÜTUNLARI
+  Kristal Golem      KRİSTAL YUMRUK    sağ-sol yumruk + ileri fışkıran kristal / 3.: KRİSTAL TAÇ
+  Yeşil Dev          DEV TOKAT         iki yumruğu önüne indirir / 3.: DEPREM SIÇRAYIŞI
+  Lav Golemi         MAGMA YARIĞI      ileri açılan kızgın yarık + ateş / 3.: VOLKAN
+  Buhar Şövalyesi    PİSTON HAMLESİ    ileri fırlayıp deler / 3.: BUHAR TAHLİYESİ
+ SAVAŞÇI sınıfı
+  Yeşil Öncü         KILIÇ KOMBOSU     sağ kesik, sol kesik, saplama
+  Güneş Paladini     GÜNEŞ YARGISI     baş üstünden inen ışık kılıcı / 3.: KUTSAL HAÇ
+  Kül Savaşçısı      KÜL MAKASI        iki bıçakla X kesik, tutuşturur / 3.: KÜL KASIRGASI
+  Sakura Ninjası     IAIDO             bir an sonra açılan kesik çizgisi / 3.: SAKURA FIRTINASI
+ ORAKÇI sınıfı
+  Fener Hayaleti     RUH FENERİ        biçme + yaratık kovalayan ruhlar / 4.: RUH ÇAĞRISI
+  Boşluk Gezgini     BOŞLUK ORAĞI      fırlatılan, çeken, geri dönen orak / 4.: KARA DELİK
+ GÖLGE SUİKASTÇI sınıfı
+  Gece Kurdu         PENÇE             üç yırtıklı pençe, kanatır / 4.: SIÇRAYIŞ
+  Kurnaz Tilki       ŞANSLI HANÇERLER  fırlatma hançerleri, altın olan kritik / 5.: YELPAZE
+  Gölge Savaşçı      GÖLGE KLONU       saplama + hedefin arkasında beliren klon / 4.: GÖLGE HAÇI
+ BÜYÜCÜ sınıfı
+  Kar Perisi         BUZ SARKITLARI    imlece düşen üç sarkıt / 5.: KAR FIRTINASI
+  Gelgit Çağırıcı    GELGİT DALGASI    büyüyerek akan, sürükleyen dalga / 5.: GİRDAP
+  Yörünge Bekçisi    YÖRÜNGE KÜRELERİ  çevresinde dönen küreler fırlar / 5.: ÜÇLÜ FIRLATMA
+  Pembe Rüya         KALP BALONU       kovalayan, yavaşlatan kalp / 5.: AŞK PATLAMASI
+  Kozmik Gezgin      TEKİLLİK          içine çeken küre / 5.: KUYRUKLU YILDIZ
+  Zaman Bükücü       ZAMAN RÜNÜ        patlar, yarım sn sonra yankılanır / 5.: ZAMAN DURDU
+  Kum Firavunu       KUM KASIRGASI     yalpalayan kum hortumu / 5.: FİRAVUNUN GÖZÜ ışını
+ FIRTINA ÇAĞIRAN sınıfı
+  Rüzgâr Şamanı      RÜZGÂR BIÇAĞI     geniş rüzgâr hilali / 6.: gezici HORTUM
+  Saat Baykuşu       TESLA ÇARKI       uçarken çevresine şimşek atan çark / 6.: AŞIRI YÜK
+  Gök Tanrısı        ZİNCİR YILDIRIM   seken yıldırım / 6.: GÖK GÜRÜLTÜSÜ
+ TOPÇU sınıfı
+  Kardan Adam        DEV KARTOPU       yuvarlandıkça büyüyen kartopu / 4.: ÇIĞ
+  Çılgın Canavar     ATEŞ HAVANI       imlece düşen, yeri yakan ateş topu / 4.: ÜÇLÜ SALVO
+  Şeker Patlaması    ŞEKER BOMBASI     5 sakız topuna dağılan bomba / 4.: DEV LOLİPOP
+ EJDER sınıfı
+  Buz Ejderi         BUZ NEFESİ        donduran nefes / 8.: BUZ DİKENLERİ
+  Ejder Ruhu         ALEV NEFESİ       yakan nefes / 8.: ATEŞ TOPU
+
+- Kitaplar bütün imza saldırılarında işler (Çoklu Atış = ek mermi / ek sıra / daha geniş yay,
+  Delme = menzil ve ek delme, ateş / buz / zehir / şok / vampir / yankı / sürü aynen).
+- Dash'ler sınıfınki olarak kaldı (dash sonrası özel vuruş kuralları da çalışır).
+- Koşu başındaki kart ve skin ayrıntısı artık karakterin imza saldırısının adını ve
+  açıklamasını gösterir.
+- Tablo: EvolveArena.py içinde "İMZA SALDIRILAR" bölümü, her karakter için @_sig(...) ile
+  başlayan kısa bir işlev. Hasar çarpanları oradan tek satırla ayarlanır.
+
+2) VURMA / HASAR YEME / ÖLME ANİMASYONLARI
+------------------------------------------
+- Vurma: gövde hamle yönünde öne atılır ve uzar; ateşli silahlarda geri teper. Yeni silah
+  pozları: yumruk (sağ/sol), fırlatma, baş üstünden indirme, büyü (asa ucu parlar), yay germe,
+  çift bıçağı içe kapama. Sıçrayan karakterler gerçekten havalanır; fırlatılan orak elden çıkar.
+- Hasar yeme: gövde darbe yönünde geri sekip ezilir, gözler acıyla kısılır, darbe noktasında
+  kıvılcım ve kırmızı halka çıkar.
+- Ölme: karakter sendeleyip yere yığılır (çarpı gözler), silahı elinden düşer, parçalar saçılır,
+  ruhu haleyle yükselir. Sonuç ekranı bu ~1,5 sn'lik animasyondan sonra gelir.
+- Yaratıklar: vururken oyuncuya doğru hamle yapıp ısırır / pençe atar / sopa indirir; hasar
+  alınca darbe yönünde sekip titrer; ölünce türüne göre yere yığılır, dönerek düşer (uçanlar),
+  ortadan ikiye ayrılır (iri olanlar) ya da şişip patlar (bombacılar).
+
+3) TAŞ MEYDAN YARATIKLARI BAŞTAN ÇİZİLDİ (patronlar ve sancaktar hariç)
+----------------------------------------------------------------------
+Yuvarlak toplar yerine, yürüyüş / kanat / kuyruk animasyonu olan yaratıklar:
+  kırmızı   -> LEŞ YİYİCİ: kambur, uzun kollu, pençeli; sürünerek koşar, çenesi açılır
+  mavi      -> MAĞARA YARASASI: zar kanat, sivri kulak, diş; kanat çırpar, yerden yüksekte uçar
+  sarı      -> KEMİK BÜYÜCÜ: kukuletalı iskelet; asasındaki kristal dolunca ateşler
+  zırhlı    -> ZIRHLI MUHAFIZ: miğfer, sorguç, pelerin, kalkan ve gürz
+  hızlı     -> ARENA KURDU: dörtnala koşan, kabarık kuyruklu, dikenli tasmalı kurt
+  dev       -> OGRE: boynuzlu, dikenli sopalı dev
+  bombacı   -> FIÇICI GOBLİN: sırtında fitili yanan barut fıçısı
+  şifacı    -> ŞAMAN: geyik boynuzlu, yapraklı asalı
+  büyücü    -> ZEHİR CADISI: sivri şapka, süpürge, kaynayan zehir şişesi
+  arı       -> DEV EŞEK ARISI: çizgili karın, vızıldayan kanatlar, iğne
+  kamikaze  -> CANLI BOMBA: bacaklı, kolları havada koşan demir bomba
+  siperci   -> LEJYONER: miğfer, mızrak, kule kalkanı
+  elit      -> ŞAMPİYON: altın zırhlı, çift baltalı gladyatör
+Sayılar (can, hasar, hız, isabet alanı) değişmedi; yalnız görünüş ve animasyon değişti.
+Öbür haritaların ve cehennemin yaratıklarına dokunulmadı.
+
+NE TEST EDİLDİ / EDİLEMEDİ
+--------------------------
+- Test edildi (ekransız ortam, pygame-ce 2.5.8): 38 karakterin her biri gerçek oyun döngüsünde
+  çizimle birlikte oynatıldı (hata yok, hile koruması uyarısı yok); her karakterin normal ve özel
+  vuruşunun ekran görüntüsü; 13 yeni yaratığın çizimi; hasar yeme, yaratık ölümü ve oyuncu ölümü
+  kareleri; ölümden sonra sonuç / isim ekranına geçiş; 140 yaratıkla kare süresi (~7 ms).
+- Test EDİLEMEDİ: gerçek ekranda elle oynanış ve ses; 2 kişilik (konuğun ekranında imza
+  saldırılarının görseli eksik kalabilir, v7'deki gibi); mobil / tarayıcı sürümü; uzun koşularda
+  (dalga 15+) karakterler arası denge - çarpanlar ilk ayar, oynayıp söylersen düzeltilir.

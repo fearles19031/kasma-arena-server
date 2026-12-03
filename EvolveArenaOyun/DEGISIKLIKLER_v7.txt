@@ -1,0 +1,76 @@
+EVOLVE ARENA - BU SÜRÜMDE DEĞİŞENLER (v7)
+==========================================
+
+EN BÜYÜK DEĞİŞİKLİK: KARAKTER SINIFLARI
+---------------------------------------
+Eskiden bütün karakterler aynı mermiyi atıyordu, yalnız rengi değişiyordu. Artık her skin
+bir SINIFA bağlı; sınıf sol tıkın NASIL vurduğunu, dash'in ne yaptığını ve taban değerleri
+(can, zırh, hız) belirliyor. 10 sınıf var:
+
+  NİŞANCI          uzak menzil, isabetli tek atış; her 5. atış delip geçen GÜÇLÜ ATIŞ.
+                   Dash: sonraki atış güçlü atış.
+  SİLAHŞOR         çok hızlı, hafif saçılan çift namlu; her 8. atış KURŞUN YELPAZESİ.
+                   Dash: şarjör tazelenir (sonraki atış yelpaze).
+  MUHAFIZ (TANK)   +70 can, +%10 zırh, daha yavaş yürür. Ağır ve yavaş KALKAN DARBESİ önündeki
+                   herkesi savurur ve yavaşlatır; her 3. vuruş yeri sarsar, sersemletir.
+                   Vurduktan sonra 1,4 sn %25 az hasar alır. Elinde kalkan çizilir.
+                   Dash: Kalkan Hücumu - yolundakileri ezer, savurur.
+  SAVAŞÇI          yakın dövüş: sağ kesik, sol kesik, ardından ileri atılan SAPLAMA (x2).
+                   Dash: sonraki vuruş %80 daha ağır.
+  ORAKÇI           geniş ve yavaş biçme, canı azalanı infaz eder; her 4. vuruş TAM TUR,
+                   öldürdükçe can çalar. Dash: sonraki biçme tam tur.
+  GÖLGE SUİKASTÇI  çok hızlı çift hançer, kısa menzil, kırılgan ama hızlı. Canı tam hedefe PUSU
+                   (kesin kritik + %60). Dash: Gölge Adım - içinden geçtiğini keser, 1,5 sn
+                   bütün vuruşlar kritik, bu sürede öldürmek dash'i yeniler.
+  BÜYÜCÜ           yavaş büyü küresi değdiği yerde PATLAR (alan hasarı); her 5. büyü dev NOVA.
+                   Dash: IŞINLANMA - ayrıldığı yerde patlama bırakır.
+  FIRTINA ÇAĞIRAN  mermi yok: yıldırım anında düşer, yaratıktan yaratığa seker; her 6. atış
+                   gök gürültüsü. Dash: arkada sersemleten statik patlama.
+  TOPÇU            mermi imlecin olduğu yere HAVAN gibi düşer ve patlar (yerde hedef halkası
+                   görünür); şişe atanlar yanan birikinti bırakır. Dash: mayın bırakır.
+  EJDER            mermi atmaz, NEFES püskürtür: önündeki konideki herkes yanar (Buz Ejderi
+                   dondurarak yavaşlatır). Dash: yerde alev bırakır.
+
+- Yakın dövüş sınıfları her öldürmede biraz can kazanır (yakına girmenin karşılığı).
+- Kitaplar sınıfa göre çalışır: Çoklu Atış yakın dövüşte yayı genişletip hasarı artırır,
+  büyücüde ek küre, topçuda ek mermi, fırtınada ek sekme. Delme yakın dövüşte menzili,
+  büyücüde patlama yarıçapını büyütür. Ateş / buz / zehir / şok / vampir / yankı / sürü
+  kitaplarının hepsi sınıf vuruşlarında da işler.
+- Animasyon: silah vuruş yönünde gerçekten savrulur (kesik, saplama, tam tur, kalkan
+  darbesi), arkasında iz bırakır; yer sarsıntısında çatlak halkası, havan mermisi yay çizer.
+- Ücretsiz iki skin iki ayrı tarz: Klasik Mavi = Nişancı, Yeşil Öncü = Savaşçı.
+- Koşu başında solda sınıf kartı çıkar (ne yaptığı + dash'i). Skin Market kartlarında sınıf
+  adı, skin ayrıntısında sınıf rozeti ve açıklaması var. Yetenek çubuğundaki "ATEŞ" yuvası
+  sınıfa göre adlanır (VURUŞ / BÜYÜ / NEFES / HAVAN ...) ve o sınıfın temposunu gösterir.
+- Hangi skin hangi sınıf: EvolveArena.py içinde CLASS_BY_WEAPON ve CLASS_BY_SKIN tabloları.
+  Sayılar (hasar, tempo, can) CLASS_DEFS tablosunda; denge buradan tek satırla ayarlanır.
+
+İSTENEN DÜZELTMELER
+-------------------
+- Pentagram 1. dalgada her şeyi tek atıyordu: "1. dalgada yavrular tek vuruşta ölür" kuralı
+  alan hasarını da vuruş sayıyordu. Alan hasarı (pentagram, ateş, su) artık bu sayaca girmez.
+  Ölçüm: 1. dalgada bir yaratık mühürde ~13 tikte ölüyor (önceden 1).
+- Koşu başında bir kez: dev bir ejderhanın GÖLGESİ ekranın üstünden geçer (hava kararır,
+  kükreme). Yalnız gölge görünür. Koşu içindeki eski tekrar eden gökyüzü geçişleri kaldırıldı,
+  yani bir daha görünmez. (Ana menüdekiler duruyor.)
+- Yapimci1903: L ile sohbeti açıp "yardım" (ya da yardim / komutlar / help) yazınca ona ait
+  bütün komutlar listelenir, liste 45 sn ekranda kalır. Başka hesapta sıradan sohbet satırıdır.
+
+YAZI / YERLEŞİM DÜZELTMELERİ
+----------------------------
+- Harita seçimi: kartlardaki iki satırlık tanıtım yazısı altındaki ayraç çizgisine değiyordu.
+- Harita seçimi: "2 KİŞİLİK" düğmesi eklenince alttaki üç düğme sola kaymış duruyordu;
+  artık üçü birlikte ortalanıyor.
+- Duraklatma: başlığın sağındaki ayraç çizgisi EVRİMLER düğmesinin altına giriyordu.
+- Nasıl Oynanır: sol tık açıklaması sınıflara göre güncellendi.
+
+NE TEST EDİLDİ / EDİLEMEDİ
+--------------------------
+- Test edildi (ekransız ortam, pygame-ce 2.5.8): 38 skinin her biri 75 sn oyun (kitaplar açık,
+  dash + bonk ile) - hata yok; her sınıfın saldırı görüntüsü; hile koruması açıkken 9 sınıf
+  (uyarı yok, bütünlük denetimi temiz); pentagram ölçümü; yardım komutu (yönetici / değil);
+  skin market, skin ayrıntısı, harita seçimi, duraklatma, nasıl oynanır ekran görüntüleri.
+- Test EDİLEMEDİ: 2 kişilik (co-op) - sınıf saldırıları ev sahibinde işler, konuğun ekranında
+  yakın dövüş animasyonu eksik görünebilir; gerçek ekran kartı / ses; mobil dokunmatik;
+  uzun koşularda (dalga 20+) sınıflar arası denge - sayılar ilk ayar, oynayıp söylersen
+  CLASS_DEFS'ten düzeltilir. Yazı taraması yalnız yukarıda sayılan ekranlarda yapıldı.
